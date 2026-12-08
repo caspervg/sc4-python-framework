@@ -13,8 +13,8 @@ from enum import IntEnum
 
 class MessageType(IntEnum):
     """SC4 Message Type Constants"""
-    CITY_INIT = 0x26C63345
-    CITY_SHUTDOWN = 0x26C63346
+    CITY_INIT = 0x26D31EC1
+    CITY_SHUTDOWN = 0x26D31EC2
     QUERY_EXEC_START = 0x26ad8e01
     QUERY_EXEC_END = 0x26ad8e02
     CHEAT_ISSUED = 0x230E27AC
