@@ -45,8 +45,8 @@ PYBIND11_EMBEDDED_MODULE(sc4_native, m) {
         .def("get_data3", &cIGZMessage2Standard::GetData3);
 
     // Common SC4 message types as constants
-    m.attr("MSG_CITY_INIT") = 0x26C63345;
-    m.attr("MSG_CITY_SHUTDOWN") = 0x26C63346;
+    m.attr("MSG_CITY_INIT") = 0x26D31EC1;
+    m.attr("MSG_CITY_SHUTDOWN") = 0x26D31EC2;
     m.attr("MSG_QUERY_EXEC_START") = 0x26ad8e01;
     m.attr("MSG_QUERY_EXEC_END") = 0x26ad8e02;
     m.attr("MSG_CHEAT_ISSUED") = 0x230E27AC;
